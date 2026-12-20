@@ -2,7 +2,8 @@
     "name": "R Development Environment",
     "image": "rocker/r-ver:latest",
     "features": {
-        "ghcr.io/devcontainers/features/git:1": {}
+        "ghcr.io/devcontainers/features/git:1": {},
+        "ghcr.io/rocker-org/devcontainer-features/r-apt:1": {}
     },
     "customizations": {
      "vscode": {
