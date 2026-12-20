@@ -1,0 +1,15 @@
+{
+    "name": "R Development Environment",
+    "image": "rocker/r-ver:latest",
+    "features": {
+        "ghcr.io/devcontainers/features/git:1": {}
+    },
+    "customizations": {
+     "vscode": {
+      "extensions": [
+       "REditorSupport.r",
+       "REditorSupport.r-syntax" 
+      ]  
+     }   
+    }
+}
